@@ -1,7 +1,7 @@
 import path from 'path';
 
 let chalk;
-import spawn from 'cross-spawn';
+import {spawnSync} from 'cross-spawn';
 import fs from 'fs-extra';
 import {readdirpPromise} from 'readdirp';
 import * as url from 'url';
@@ -123,7 +123,7 @@ function epack ({file, opts}) {
 	const processEnv = {...process.env};
 	delete processEnv.NODE_OPTIONS;
 
-	const result = spawn.sync('enact', opts, {
+	const result = spawnSync('enact', opts, {
 		cwd: process.cwd(),
 		env: {
 			...processEnv,
