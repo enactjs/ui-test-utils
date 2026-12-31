@@ -1,5 +1,9 @@
 # Change Log
 
+## [4.1.1] (December 31, 2026)
+
+* Updated dependencies.
+
 ## [4.1.0] (November 9, 2026)
 
 * Updated `webdriverio` and related `@wdio/*` dependencies to version 10, `@wdio/visual-service` to version 11 and `expect-webdriverio` to version 8.
